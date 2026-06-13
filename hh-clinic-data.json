@@ -1,0 +1,646 @@
+{
+  "clinic": {
+    "id": "sanjeevani-ujjain",
+    "name": "Sanjeevani Dental Care",
+    "tagline": "A calm, modern dental practice in the heart of Ujjain.",
+    "taglineHi": "उज्जैन के मध्य में एक शांत, आधुनिक दंत क्लिनिक।",
+    "established": 2014,
+    "logoUrl": "",
+    "heroImageUrl": "",
+    "addressLine1": "42, Agar Road, Near Freeganj Tower",
+    "addressLine2": "",
+    "city": "Ujjain",
+    "state": "Madhya Pradesh",
+    "stateHi": "मध्य प्रदेश",
+    "pincode": "456010",
+    "country": "India",
+    "mapLat": 23.1793,
+    "mapLng": 75.7849,
+    "mapEmbedUrl": "https://www.google.com/maps/place/Sanjeevani+Dental+Care+and+Implant+Centre/@23.1771009,75.7880331,17z/data=!3m1!4b1!4m6!3m5!1s0x3963746ea3709c67:0x3e348080acdbeff6!8m2!3d23.177096!4d75.790608!16s%2Fg%2F11f4ytvrjk?entry=ttu&g_ep=EgoyMDI2MDYwOS4wIKXMDSoASAFQAw%3D%3D",
+    "phoneReception": "+919711232553",
+    "phoneEmergency": "+918376970886",
+    "email": "monika@sanjeevani-dental.in",
+    "whatsapp": "+91 99999 00000",
+    "website": "https://hellohospital.in/clinic/sanjeevani",
+    "hours": [
+      {
+        "day": "Sun",
+        "dayHi": "रवि",
+        "closed": true,
+        "open": "",
+        "close": ""
+      },
+      {
+        "day": "Mon",
+        "dayHi": "सोम",
+        "closed": true,
+        "open": "10:00 AM",
+        "close": "8:00 PM"
+      },
+      {
+        "day": "Tue",
+        "dayHi": "मंगल",
+        "closed": false,
+        "open": "10:00 AM",
+        "close": "8:00 PM"
+      },
+      {
+        "day": "Wed",
+        "dayHi": "बुध",
+        "closed": false,
+        "open": "10:00 AM",
+        "close": "8:00 PM"
+      },
+      {
+        "day": "Thu",
+        "dayHi": "गुरु",
+        "closed": false,
+        "open": "10:00 AM",
+        "close": "8:00 PM"
+      },
+      {
+        "day": "Fri",
+        "dayHi": "शुक्र",
+        "closed": false,
+        "open": "10:00 AM",
+        "close": "8:00 PM"
+      },
+      {
+        "day": "Sat",
+        "dayHi": "शनि",
+        "closed": false,
+        "open": "10:00 AM",
+        "close": "2:00 PM"
+      }
+    ],
+    "amenities": [
+      {
+        "en": "Wheelchair accessible",
+        "hi": "Wheelchair accessible"
+      },
+      {
+        "en": "Free parking",
+        "hi": "Free parking"
+      },
+      {
+        "en": "Kids play corner",
+        "hi": "Kids play corner"
+      },
+      {
+        "en": "Air-conditioned",
+        "hi": "Air-conditioned"
+      }
+    ],
+    "paymentMethods": [
+      "Visa",
+      "Mastercard",
+      "UPI",
+      "Cash",
+      "EMI"
+    ],
+    "insurances": [
+      "Star Health",
+      "HDFC Ergo",
+      "Niva Bupa"
+    ],
+    "photos": [
+      {
+        "url": "",
+        "label": "Reception",
+        "labelHi": "रिसेप्शन",
+        "bg": "linear-gradient(135deg, #cbd5e1, #94a3b8)"
+      },
+      {
+        "url": "",
+        "label": "Treatment room",
+        "labelHi": "उपचार कक्ष",
+        "bg": "linear-gradient(135deg, #a7f3d0, #6ee7b7)"
+      },
+      {
+        "url": "",
+        "label": "Kids corner",
+        "labelHi": "बच्चों का कोना",
+        "bg": "linear-gradient(135deg, #fde68a, #fbbf24)"
+      },
+      {
+        "url": "",
+        "label": "Sterilization",
+        "labelHi": "स्टरलाइज़ेशन",
+        "bg": "linear-gradient(135deg, #c7d2fe, #818cf8)"
+      }
+    ],
+    "awards": [
+      {
+        "year": "2024",
+        "text": "Featured in The Hindu — \"Compassionate Dentistry in Tier-2 Cities\"",
+        "textHi": "द हिन्दू में फ़ीचर"
+      },
+      {
+        "year": "2023",
+        "text": "Indian Endodontic Society — Young Practitioner Award",
+        "textHi": "भारतीय एंडोडॉन्टिक सोसाय��ी — युवा चिकित्सक पुरस्कार"
+      },
+      {
+        "year": "2022",
+        "text": "Best Dental Clinic, Ujjain — MP Healthcare Awards",
+        "textHi": ""
+      }
+    ],
+    "brand": {
+      "accentColor": "#0d9488",
+      "displayFont": "inter",
+      "greetingStyle": "namaste",
+      "showFloatingCards": true,
+      "showHelloHospitalBadge": true,
+      "bilingualEnabled": true
+    },
+    "shortCode": "sanjeevani",
+    "fullName": "Sanjeevani Dental Care & Implant Centre"
+  },
+  "doctors": [
+    {
+      "id": "monika-s-bansal",
+      "slug": "monika-s-bansal",
+      "active": true,
+      "salutation": "Dr.",
+      "firstName": "Monika",
+      "lastName": "S Bansal",
+      "qualifications": "BDS, MDS",
+      "specialty": "Dentist",
+      "specialtyHi": "दंत चिकित्सक",
+      "subSpecialty": "Cosmetic & Restorative Dentistry",
+      "subSpecialtyHi": "कॉस्मेटिक एवं पुनर्स्थापना",
+      "photoUrl": "assets/dr-monika.jpg",
+      "languagesSpoken": [
+        {
+          "en": "Hindi",
+          "hi": "हिंदी"
+        },
+        {
+          "en": "English",
+          "hi": "अंग्रेज़ी"
+        },
+        {
+          "en": "Marwari",
+          "hi": "मारवाड़ी"
+        }
+      ],
+      "councilRegistration": "MP Dental Council #DC-12048",
+      "practiceSince": 2014,
+      "patientsTreated": 2000,
+      "googleRating": 4.9,
+      "googleReviewCount": 612,
+      "avgWaitTime": "< 5m",
+      "acceptingPatients": true,
+      "hero": {
+        "tagline": "Twelve years of gentle, precise dentistry. From routine cleanings to full smile design — every visit is planned around your comfort.",
+        "taglineHi": "बारह वर्षों की कोमल, सटीक दंत चिकित्सा। नियमित सफ़ाई से लेकर पूर्ण स्माइल डिज़ाइन तक — हर मुलाक़ात आपके आराम के लिए।",
+        "testimonialQuote": "She made my daughter actually look forward to her dental visits.",
+        "testimonialQuoteHi": "उन्होंने मेरी बेटी को दंत चिकित्सक के पास जाने के लिए उत्साहित कर दिया।",
+        "testimonialAuthor": "— Priya M., Google review"
+      },
+      "about": {
+        "headline": "Dentistry that respects",
+        "headlineHl": "your time, fears, and budget.",
+        "headlineHi": "दंत चिकित्सा जो आपके",
+        "headlineHlHi": "समय और बजट का सम्मान करे।",
+        "body": "I trained at Government Dental College Indore and spent three years on the surgical team at Sanjeevani before starting my own practice. My approach is simple — explain everything, never rush a procedure, and treat each mouth like it belongs to my own family.",
+        "bodyHi": "मैंने सरकारी डेंटल कॉलेज इंदौर से प्रशिक्षण लिया और संजीवनी में तीन साल सर्जिकल टीम में काम किया। मेरा तरीक़ा सरल है — हर बात समझाना, कोई जल्दबाज़ी नहीं, और हर मरीज़ को अपने परिवार जैसा मानना।",
+        "pullQuote": "The chair is mine. The mouth is yours. The plan is ours — we agree before we start.",
+        "pullQuoteHi": "कुर्सी मेरी है। मुँह आपका है। और इलाज की योजना हमारी — हम शुरू करने से पहले सहमत होते हैं।",
+        "philosophy": "Prevention over treatment. Always.",
+        "philosophyHi": "इलाज से पहले रोकथाम।"
+      },
+      "memberships": [
+        "Indian Dental Association (Life Member)",
+        "Indian Endodontic Society",
+        "MP Dental Council #DC-12048"
+      ],
+      "services": [
+        {
+          "icon": "Sparkles",
+          "name": "Smile design",
+          "nameHi": "स्मा��ल डिज़ाइन",
+          "description": "Veneers, whitening, bonding — planned with digital previews.",
+          "descriptionHi": "विनियर, व्हाइटनिंग, बॉन्डिंग।",
+          "priceFrom": "",
+          "span": 2
+        },
+        {
+          "icon": "Activity",
+          "name": "Root canal therapy",
+          "nameHi": "रूट कैनाल",
+          "description": "Single-sitting RCT with rotary endo. Painless protocol.",
+          "descriptionHi": "एक बैठक में दर्द रहित।",
+          "priceFrom": "₹4,500+"
+        },
+        {
+          "icon": "Smile",
+          "name": "Pediatric care",
+          "nameHi": "बच्चों की देखभाल",
+          "description": "Calm, child-friendly visits with parent in the room.",
+          "descriptionHi": "बच्चों के अनुकूल विज़िट।",
+          "priceFrom": "₹800+"
+        },
+        {
+          "icon": "Stethoscope",
+          "name": "Implants & full-mouth",
+          "nameHi": "इम्प्लांट",
+          "description": "Single tooth or full-arch with 3D-planned placement.",
+          "descriptionHi": "3D योजना के साथ।",
+          "priceFrom": "₹35,000+"
+        },
+        {
+          "icon": "Heart",
+          "name": "Cleaning & prevention",
+          "nameHi": "सफ़ाई और रोकथाम",
+          "description": "Ultrasonic scaling, fluoride, sealants. 30 minutes.",
+          "descriptionHi": "30 मिनट में पूरी।",
+          "priceFrom": "₹1,200"
+        },
+        {
+          "icon": "Shield",
+          "name": "Gum treatment",
+          "nameHi": "मसूड़ों का इलाज",
+          "description": "Laser-assisted therapy for bleeding gums and pockets.",
+          "descriptionHi": "लेज़र थेरेपी।",
+          "priceFrom": "₹6,000+"
+        },
+        {
+          "icon": "Award",
+          "name": "Orthodontics & aligners",
+          "nameHi": "ऑर्थोडोंटिक्स",
+          "description": "Traditional braces and clear aligners for adults & teens.",
+          "descriptionHi": "ब्रेसेज़ और अलाइनर।",
+          "priceFrom": "₹45,000+",
+          "span": 2
+        }
+      ],
+      "booking": {
+        "consultationFee": 500,
+        "slotDurationMin": 30,
+        "schedule": {
+          "0": {
+            "closed": true,
+            "mornStart": "10:00 AM",
+            "mornEnd": "02:00 PM",
+            "eveStart": "05:00 PM",
+            "eveEnd": "08:00 PM",
+            "fee": 500
+          },
+          "1": {
+            "closed": false,
+            "mornStart": "10:00 AM",
+            "mornEnd": "02:00 PM",
+            "eveStart": "05:00 PM",
+            "eveEnd": "08:00 PM",
+            "fee": 500
+          },
+          "2": {
+            "closed": false,
+            "mornStart": "10:00 AM",
+            "mornEnd": "02:00 PM",
+            "eveStart": "05:00 PM",
+            "eveEnd": "08:00 PM",
+            "fee": 500
+          },
+          "3": {
+            "closed": false,
+            "mornStart": "10:00 AM",
+            "mornEnd": "02:00 PM",
+            "eveStart": "05:00 PM",
+            "eveEnd": "08:00 PM",
+            "fee": 500
+          },
+          "4": {
+            "closed": false,
+            "mornStart": "10:00 AM",
+            "mornEnd": "02:00 PM",
+            "eveStart": "05:00 PM",
+            "eveEnd": "08:00 PM",
+            "fee": 500
+          },
+          "5": {
+            "closed": false,
+            "mornStart": "10:00 AM",
+            "mornEnd": "02:00 PM",
+            "eveStart": "05:00 PM",
+            "eveEnd": "08:00 PM",
+            "fee": 500
+          },
+          "6": {
+            "closed": false,
+            "mornStart": "10:00 AM",
+            "mornEnd": "02:00 PM",
+            "eveStart": "",
+            "eveEnd": "",
+            "fee": 500
+          }
+        },
+        "busy": {
+          "0": [],
+          "1": [
+            "11:00 AM",
+            "12:30 PM",
+            "5:30 PM"
+          ],
+          "2": [
+            "10:00 AM",
+            "10:30 AM",
+            "6:00 PM",
+            "6:30 PM"
+          ],
+          "3": [
+            "1:30 PM",
+            "7:00 PM",
+            "7:30 PM"
+          ],
+          "4": [],
+          "5": [
+            "10:00 AM",
+            "12:00 PM",
+            "5:00 PM",
+            "5:30 PM"
+          ],
+          "6": []
+        },
+        "reasons": [
+          {
+            "en": "General consultation",
+            "hi": "सामान्य परामर्श"
+          },
+          {
+            "en": "Cleaning",
+            "hi": "सफ़ाई"
+          },
+          {
+            "en": "Tooth pain",
+            "hi": "दांत दर्द"
+          },
+          {
+            "en": "Cosmetic",
+            "hi": "कॉस्मेटिक"
+          },
+          {
+            "en": "Pediatric",
+            "hi": "बच्चों के लिए"
+          },
+          {
+            "en": "Follow-up",
+            "hi": "फ़ॉलोअप"
+          }
+        ],
+        "rescheduleWindowHrs": 2,
+        "referralOffer": "Patients who book via referral get their first cleaning free.",
+        "referralOfferHi": "रेफ़रल से पहली सफ़ाई मुफ़्त।",
+        "holidays": [
+          {
+            "date": "2026-05-28",
+            "reason": "holiday"
+          },
+          {
+            "date": "2026-06-18",
+            "reason": "holi"
+          }
+        ],
+        "appointmentsPerSlot": 1
+      },
+      "reviews": {
+        "source": "manual",
+        "googlePlaceUrl": "https://www.google.com/maps",
+        "distribution": [
+          {
+            "stars": 5,
+            "percent": 92
+          },
+          {
+            "stars": 4,
+            "percent": 6
+          },
+          {
+            "stars": 3,
+            "percent": 1
+          },
+          {
+            "stars": 2,
+            "percent": 0.5
+          },
+          {
+            "stars": 1,
+            "percent": 0.5
+          }
+        ],
+        "items": [
+          {
+            "name": "Priya M.",
+            "initial": "P",
+            "color": "#7c3aed",
+            "stars": 5,
+            "when": "2 weeks ago",
+            "whenHi": "2 हफ़्ते पहले",
+            "text": "She made my 7-year-old actually look forward to her dental visits. The clinic has a play area, and Dr. Monika explained every step before doing it. Worth the drive from Indore.",
+            "textHi": "मेरी 7 साल की बेटी अब डेंटिस्ट के पास जाने को तैयार रहती है। डॉ. मोनिका हर कदम पहले समझाती हैं।"
+          },
+          {
+            "name": "Rohan S.",
+            "initial": "R",
+            "color": "#0891b2",
+            "stars": 5,
+            "when": "1 month ago",
+            "whenHi": "1 महीना पहले",
+            "text": "Got an RCT done in a single sitting. Felt zero pain, and the cost was exactly what they quoted on WhatsApp before I arrived. Very rare in healthcare these days.",
+            "textHi": "एक ही बैठक में RCT। कोई दर्द नहीं और कीमत वही जो व्हाट्सऐप पर बताई गई थी।"
+          },
+          {
+            "name": "Anjali K.",
+            "initial": "A",
+            "color": "#db2777",
+            "stars": 5,
+            "when": "3 weeks ago",
+            "whenHi": "3 हफ़्ते पहले",
+            "text": "I had been avoiding dentists for 8 years out of fear. Dr. Monika spent 20 minutes just talking through my anxiety before any examination. Got my full cleaning done the same day.",
+            "textHi": "8 साल से डेंटिस्ट से डरती थी। डॉ. मोनिका ने पहले 20 मिनट सिर्फ़ बात की।"
+          },
+          {
+            "name": "Vikram P.",
+            "initial": "V",
+            "color": "#16a34a",
+            "stars": 5,
+            "when": "2 months ago",
+            "whenHi": "2 महीने पहले",
+            "text": "Got two implants done over 6 months. Every follow-up was reminded automatically. Aftercare was thorough. Clinic feels premium without trying to upsell.",
+            "textHi": "6 महीने में दो इम्प्लांट। हर फ़ॉलोअप का रिमाइंडर अपने आप। बिना ज़बरदस्ती।"
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "q": "Do I need a referral?",
+          "qHi": "क्या रेफ़रल की ज़रूरत है?",
+          "a": "No. Walk-ins and online bookings are equally welcome. Bring any previous X-rays or reports if available — Dr. Monika reviews them before the consultation.",
+          "aHi": "नहीं। ऑनलाइन बुकिंग और वॉक-इन दोनों स्वीकार हैं। पुरानी रिपोर्ट साथ लाएँ।"
+        },
+        {
+          "q": "How are charges quoted?",
+          "qHi": "फ़ीस कैसे तय होती है?",
+          "a": "After the initial consultation (₹500), you receive a written treatment plan with line-item costs on WhatsApp. Nothing starts until you approve.",
+          "aHi": "पहले परामर्श (₹500) के बाद, व्हाट्सऐप पर लिखित योजना। आपकी मंज़ूरी के बिना कुछ नहीं।"
+        },
+        {
+          "q": "Is my data and photos safe?",
+          "qHi": "क्या मेरा डेटा सुरक्षित है?",
+          "a": "Yes. All records are stored on encrypted Indian servers under the DPDP Act. HelloHospital acts as a Data Processor and never uses your information for marketing.",
+          "aHi": "हाँ। DPDP अधिनियम के तहत भ����������������तीय सर्वरों पर। HelloHospital सिर्फ़ डेटा प्रोसेसर है।"
+        },
+        {
+          "q": "Can I cancel or reschedule?",
+          "qHi": "क्या मैं र��्द या बदल सकता हूँ?",
+          "a": "Free reschedule up to 2 hours before the appointment. Less than 2 hours, a courtesy notice on WhatsApp is enough — no cancellation fee on your first visit.",
+          "aHi": "2 घंटे पहले तक मुफ़्त बदलाव। पहली विज़िट पर कोई रद्दीकरण शुल्क नहीं।"
+        },
+        {
+          "q": "Are children welcome?",
+          "qHi": "क्या बच्चे आ सकते हैं?",
+          "a": "Absolutely. There is a separate pediatric chair, a play corner, and Dr. Monika has specific pediatric training. Parents are encouraged to stay in the room.",
+          "aHi": "बिल्कुल। अलग बाल चिकित्सा कुर्सी, खेल कोना, और माता-पिता कमरे में रह सकते हैं।"
+        },
+        {
+          "q": "What hygiene protocol do you follow?",
+          "qHi": "स्वच्छता प्रोटोकॉल क्या है?",
+          "a": "All instruments are autoclaved between patients. Single-use disposables for needles and suction tips. Sterilization logs are available on request.",
+          "aHi": "सभी उपकरण ऑटोक्लेव। एकल-उपयोग सामग्री। रिकॉर्ड माँगने पर उपलब्ध।"
+        }
+      ],
+      "chatbot": {
+        "enabled": true,
+        "welcome": "Hi! I'm the booking assistant for Dr. Monika's clinic. I'll do a quick triage and then hand you over to her on WhatsApp.",
+        "welcomeHi": "नमस्ते! मैं डॉ. मोनिका की क्लिनिक की बुकिंग सहायक हूँ। एक छोटी जाँच के बाद आपको व्हाट्सऐप पर भेज देती हूँ।",
+        "intents": [
+          {
+            "label": "Tooth pain",
+            "labelHi": "दांत दर्द",
+            "followUp": "Sorry to hear. How long has it been hurting?",
+            "followUpHi": "क्षमा करें। कितने समय से दर्द है?"
+          },
+          {
+            "label": "Want a cleaning",
+            "labelHi": "सफ़ाई चाहिए",
+            "followUp": "Great. Is this your first time at Sanjeevani?",
+            "followUpHi": "बहुत बढ़िया। क्या यह आपकी पहली विज़िट है?"
+          },
+          {
+            "label": "Cost question",
+            "labelHi": "लागत के बारे में",
+            "followUp": "Of course. Which treatment do you have in mind?",
+            "followUpHi": "ज़रूर। किस इलाज के बारे में?"
+          },
+          {
+            "label": "For my child",
+            "labelHi": "बच्चे के लिए",
+            "followUp": "Wonderful. How old is your little one?",
+            "followUpHi": "��द्भुत। बच्चा कितने साल का है?"
+          },
+          {
+            "label": "Emergency",
+            "labelHi": "आपातकाल",
+            "followUp": "I'm flagging this as urgent. What happened?",
+            "followUpHi": "इसे आपातकालीन मान रही हूँ। क्या हुआ?"
+          }
+        ]
+      },
+      "sections": {
+        "about": true,
+        "qualifications": true,
+        "services": true,
+        "booking": true,
+        "reviews": true,
+        "clinic": true,
+        "awards": true,
+        "faq": true,
+        "chatbot": true,
+        "mobileCTA": true,
+        "shareModal": true,
+        "trustStrip": true
+      },
+      "education": [
+        {
+          "years": "2008–2013",
+          "title": "BDS · Bachelor of Dental Surgery",
+          "org": "Government Dental College, Indore",
+          "detail": "Gold medal · Operative Dentistry"
+        },
+        {
+          "years": "2013–2014",
+          "title": "Junior Resident",
+          "org": "AIIMS Bhopal · Oral & Maxillofacial",
+          "detail": "Trauma rotation"
+        },
+        {
+          "years": "2014–2017",
+          "title": "MDS · Conservative & Endodontics",
+          "org": "D.Y. Patil Dental School, Pune",
+          "detail": "Thesis: Minimally invasive RCT in pediatric molars"
+        },
+        {
+          "years": "2017–2020",
+          "title": "Senior Surgeon",
+          "org": "Sanjeevani Dental Care, Ujjain",
+          "detail": "Led full-mouth rehabilitation cases"
+        },
+        {
+          "years": "2020–now",
+          "title": "Principal Dentist & Co-founder",
+          "org": "Sanjeevani Dental Care & Implant Centre",
+          "detail": "Independent practice · 8,400+ patients"
+        }
+      ],
+      "qualificationsSection": {
+        "eyebrow": "Qualifications",
+        "eyebrowHi": "योग्यता",
+        "title": "Trained at India's",
+        "titleHl": "finest institutions.",
+        "titleHi": "भारत के",
+        "titleHlHi": "श्रेष्ठ संस्थानों में।"
+      }
+    },
+    {
+      "id": "add-yourself",
+      "slug": "add-yourself",
+      "active": false,
+      "salutation": "Dr.",
+      "firstName": "",
+      "lastName": "",
+      "qualifications": "",
+      "specialty": "",
+      "photoUrl": "",
+      "hero": {},
+      "about": {},
+      "memberships": [],
+      "services": [],
+      "booking": {
+        "schedule": {},
+        "busy": {},
+        "reasons": [],
+        "holidays": [
+          {
+            "date": "2026-05-28",
+            "reason": "holiday"
+          }
+        ],
+        "appointmentsPerSlot": 1
+      },
+      "reviews": {
+        "items": [],
+        "distribution": []
+      },
+      "faqs": [],
+      "chatbot": {
+        "enabled": false,
+        "intents": []
+      },
+      "languagesSpoken": [],
+      "sections": {},
+      "education": []
+    }
+  ]
+}

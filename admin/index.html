@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Admin Panel — HelloHospital Clinic CMS</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='24' y='20' width='12' height='60' rx='3' fill='%230f172a'/%3E%3Cpath d='M36 44H64V54H36V44Z' fill='%230d9488'/%3E%3Crect x='64' y='20' width='12' height='60' rx='3' fill='%230d9488'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+
+<!-- ── Auth Screen ─────────────────────────────────────────────────────────── -->
+<div id="auth-screen">
+  <div class="auth-card">
+    <div class="auth-logo">
+      <svg viewBox="0 0 100 100" width="36" height="36">
+        <rect x="24" y="20" width="12" height="60" rx="3" fill="#0f172a"/>
+        <path d="M36 44H64V54H36V44Z" fill="#0d9488"/>
+        <path d="M50 44L56 36H64V44H50Z" fill="#0d9488"/>
+        <rect x="64" y="20" width="12" height="60" rx="3" fill="#0d9488"/>
+      </svg>
+      <div class="auth-logo-text"><span style="color:#0f172a">Hello</span><span style="color:#0d9488">Hospital</span> <span style="color:#64748b; font-weight:600">Admin</span></div>
+    </div>
+    <h1 class="auth-title">Clinic Admin Panel</h1>
+    <p class="auth-subtitle">Enter your admin password to manage the clinic website.</p>
+    <div class="auth-hint" id="auth-hint"></div>
+    <form id="auth-form">
+      <label class="field-label">Password</label>
+      <div class="input-wrap">
+        <input type="password" id="auth-input" class="field-input" placeholder="adminmonika" autocomplete="current-password" />
+        <button type="button" id="toggle-pw" class="pw-toggle">👁</button>
+      </div>
+      <div class="auth-error" id="auth-error" style="display:none">Incorrect password. Try "admin" + doctor's first name in lowercase (e.g. adminmonika).</div>
+      <button type="submit" class="btn-primary" style="width:100%;margin-top:20px">Sign in →</button>
+    </form>
+    <div class="auth-footer">Powered by <strong>HelloHospital</strong> · DPDP Act compliant</div>
+  </div>
+</div>
+
+<!-- ── Admin App ──────────────────────────────────────────────────────────── -->
+<div id="admin-app" style="display:none">
+  <!-- Sidebar -->
+  <nav id="sidebar">
+    <div class="sidebar-logo">
+      <svg viewBox="0 0 100 100" width="28" height="28"><rect x="24" y="20" width="12" height="60" rx="3" fill="#0f172a"/><path d="M36 44H64V54H36V44Z" fill="#0d9488"/><path d="M50 44L56 36H64V44H50Z" fill="#0d9488"/><rect x="64" y="20" width="12" height="60" rx="3" fill="#0d9488"/></svg>
+      <span class="sidebar-brand"><span style="color:#0f172a">Hello</span><span style="color:#0d9488">Hospital</span></span>
+    </div>
+    <div class="sidebar-doctor" id="sidebar-doctor"></div>
+    <div class="nav-list" id="nav-list"></div>
+    <div class="sidebar-bottom">
+      <a href="../Dr. Monika - Booking site.html" target="_blank" class="btn-preview">🔗 View live site</a>
+      <button id="logout-btn" class="btn-logout">🔒 Lock</button>
+    </div>
+  </nav>
+
+  <!-- Main -->
+  <main id="main-content">
+    <header class="main-header">
+      <div>
+        <h2 class="main-title" id="main-title">Identity</h2>
+        <div class="main-subtitle" id="main-subtitle">Manage doctor profile</div>
+      </div>
+      <div class="header-actions">
+        <span class="save-status" id="save-status">All changes saved</span>
+        <button class="btn-primary" id="save-btn" onclick="AdminPanel.save()">Save changes</button>
+      </div>
+    </header>
+
+    <div id="tab-panels"></div>
+  </main>
+
+  <!-- Preview panel -->
+  <aside id="preview-panel">
+    <div class="preview-header">
+      <span class="preview-label">🔴 Live Preview</span>
+      <div style="display:flex;gap:8px">
+        <button onclick="AdminPanel.refreshPreview()" class="btn-sm">↻ Refresh</button>
+        <button onclick="AdminPanel.togglePreview()" class="btn-sm" id="preview-toggle">Hide</button>
+      </div>
+    </div>
+    <iframe id="preview-frame" src="../Dr. Monika - Booking site.html" title="Live preview"></iframe>
+  </aside>
+</div>
+
+<!-- Load data.js from parent dir (shared with public site) -->
+<script src="../data.js?v=20260527"></script>
+<script src="admin.js?v=20260527"></script>
+</body>
+</html>

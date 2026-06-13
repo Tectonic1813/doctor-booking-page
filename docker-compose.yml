@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    container_name: hello-hospital-booking
+    ports:
+      - "8090:8090"
+    volumes:
+      - .:/app
+    environment:
+      - NODE_ENV=development
+      - PORT=8090

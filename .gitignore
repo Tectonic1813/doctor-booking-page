@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+server.log
+npm-debug.log*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Environment
+.env
+.env.local
+.env.production
+
+# OS generated
+Thumbs.db
+
+# Uploads (runtime generated)
+uploads/
+
+# IDE
+.vscode/
+.idea/
